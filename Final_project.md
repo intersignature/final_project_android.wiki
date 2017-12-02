@@ -41,7 +41,7 @@
 * [APK Link สำรอง](https://drive.google.com/file/d/129vhqktMVLf-sKCsMfABP83Z3uRMaOY3/view)
 # ชุดการทดสอบ
 ## UI TEST (VDO and Result)
-* [VDO UI TEST](https://www.youtube.com/watch?v=q9k2GXe-AV4&feature=youtu.be)
+* [VDO UI TEST](https://www.youtube.com/watch?v=bErDsMzXz9w&feature=youtu.be)
 * Result
 ![](https://i.imgur.com/B5Rvn7c.png)
 # Link บน Play Store
