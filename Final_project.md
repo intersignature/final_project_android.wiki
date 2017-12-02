@@ -37,8 +37,12 @@
 # Link ของ VDO สำหรับการนำเสนอผลงาน
 * 
 # Link ของไฟล์ APK
-* [APK Link](https://drive.google.com/file/d/129vhqktMVLf-sKCsMfABP83Z3uRMaOY3/view)
+* [APK Link หลัก](https://raw.githubusercontent.com/intersignature/final_project_android/master/Eventontheday/app/release/app-release.apk)
+* [APK Link สำรอง](https://drive.google.com/file/d/129vhqktMVLf-sKCsMfABP83Z3uRMaOY3/view)
 # ชุดการทดสอบ
-* 
+## UI TEST (VDO and Result)
+* [VDO UI TEST](https://www.youtube.com/watch?v=q9k2GXe-AV4&feature=youtu.be)
+* Result
+![](https://i.imgur.com/B5Rvn7c.png)
 # Link บน Play Store
 * [Event On The Day in Play Store](https://play.google.com/store/apps/details?id=kmitl.final_project.sirichai.eventontheday&hl=en)
