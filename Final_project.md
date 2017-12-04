@@ -35,7 +35,7 @@
 * การรับค่าจาก Google Places API
 ![](https://i.imgur.com/2T1gInR.png)
 # Link ของ VDO สำหรับการนำเสนอผลงาน
-* https://youtu.be/zv8ktdz-ock
+* [VDO: Event On The Day](https://youtu.be/zv8ktdz-ock)
 # Link ของไฟล์ APK
 * [APK Link หลัก](https://github.com/intersignature/final_project_android/blob/master/Eventontheday/app/release/app-release.apk)
 * [APK Link สำรอง](https://drive.google.com/a/kmitl.ac.th/file/d/18TOhCRSIf__39qNhGB8gyOVwCdP10KRO/view?usp=sharing)
